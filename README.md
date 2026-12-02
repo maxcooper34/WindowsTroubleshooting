@@ -16,6 +16,7 @@
   <li>Task Manager</li>
   <li>Device Manager</li>
   <li>Reliability Monitor</li>
+  <li>Remote Desktop</li>
 </ul>
 
 <h2>Environments Used </h2>
