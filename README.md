@@ -1,4 +1,4 @@
-<h1>Windows Troubleshooting</h1>
+<h1>Windows Troubleshooting - Networking, OS Booting, Remote Desktop, and User Profiles</h1>
 
 <h2>Description</h2>
 <p>Below are a series of Windows troubleshooting labs I prepared. They focus on DNS Resolution Failures, Boot Configuration Errors, Performance Issues, Corrupt User Profiles, and Remote Desktop Connection. These labs allow me to utilize several different Windows utilities and commands in order to diagnose problems</p>
