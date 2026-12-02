@@ -21,6 +21,7 @@
 <h2>Environments Used </h2>
 <ul>
   <li>Windows 11 Pro</li>
+  <li>Windows RE </li>
   <li>VirtualBox</li>
   <li>Command Prompt</li>
   <li>Firefox</li>
