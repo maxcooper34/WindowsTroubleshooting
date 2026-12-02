@@ -28,10 +28,10 @@
 
 <h2>Labs</h2>
 <p><a href ="#l1">DNS Resolution Failure</a><br>
-Boot Configuration Problems<br>
-System Performance<br>
-Remote Desktop Connection<br>
-Corrupt User Profile</p>
+<a href ="#l2">Boot Configuration Problems</a><br>
+<a href ="#l3">System Performance</a><br>
+<a href ="#l4">Remote Desktop Connection</a><br>
+<a href ="#l5">Corrupt User Profile</a></p>
 
 <h2 id="l1">Lab #1: DNS Resolution Failure</h2>
 
