@@ -73,3 +73,26 @@
 </p>
 
 <hr>
+
+<p align="center">
+<img width="700" alt="Screenshot 2026-12-02 125525" src="https://github.com/user-attachments/assets/bdb0e214-c7da-4ae9-9987-8ced4adc7eac" />
+</p>
+
+<p align="center">
+ <b>STEP 5: Check internet connection to ensure DNS server has failed. Message shows site cannot be reached with error "dnsNOTFOUND"</b>
+</p>
+
+<hr>
+
+<p align="center">
+<img width="700"alt="Screenshot 2026-12-02 125625" src="https://github.com/user-attachments/assets/c0ebaa2e-596a-4fb5-86b6-1a6995c480af" />
+<img width="700" alt="Screenshot 2026-12-02 125610" src="https://github.com/user-attachments/assets/e5764fca-34ff-4eb5-8232-ff48b1faf88d" />
+
+</p>
+
+<p align="center">
+ <b>STEP 6: Reconfigure both IPv4 and IPv6 to "Obtain DNS server address automatically"</b>
+</p>
+
+<hr>
+
