@@ -62,3 +62,14 @@
  <b>STEP 3: Repeat STEP 2, but change the DNS server address to another non-routable address such as 100::1</b>
 </p>
 
+<hr>
+
+<p align="center">
+<img width="700" alt="Screenshot 2026-12-02 125410" src="https://github.com/user-attachments/assets/205e9820-5026-47e7-bb85-34b834c909d6" />
+</p>
+
+<p align="center">
+ <b>STEP 4: Test internet connectivity. Ping google.com and query the DNS. Connection to internet has failed and DNS has timed out  </b>
+</p>
+
+<hr>
