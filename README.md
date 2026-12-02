@@ -64,7 +64,7 @@
 </p>
 
 <p align="center">
- <b>STEP 3: Repeat STEP 2, but change the DNS server address to another non-routable address such as 100::1</b>
+ <b>STEP 3: Repeat STEP 2, but change the IPv6 DNS server address to another non-routable address such as 100::1</b>
 </p>
 
 <hr>
