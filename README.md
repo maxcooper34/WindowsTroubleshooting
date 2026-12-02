@@ -122,6 +122,9 @@
 <br><br><br>
 
 <h2 id="l2">Lab #2: Boot Configuration, OS Cannot Boot</h2>
+<p align="center">
+  This is a simulation of a Boot failure preventing the computer from being to load to the operating system.
+</p>
 
 
 
