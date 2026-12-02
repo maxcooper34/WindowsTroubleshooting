@@ -1,7 +1,7 @@
-<h1>Windows Troubleshooting & Configuration - DNS, OS Booting, Performance, User Profiles, and Remote Desktop</h1>
+<h1>Windows Troubleshooting & Configurations - DNS, OS Booting, Firewall Port Blocking, User Profiles, and Remote Desktop</h1>
 
 <h2>Description</h2>
-<p>Below are a series of Windows troubleshooting labs I prepared. They focus on DNS Resolution Failures, Boot Configuration Errors, Port Blocking, Corrupt User Profiles, and Remote Desktop Connection. These labs allow me to utilize several different Windows utilities and commands in order to diagnose problems</p>
+<p>Below are a series of Windows troubleshooting and configuration labs I prepared. They focus on DNS Resolution Failures, Boot Configuration Errors, Port Blocking, Corrupt User Profiles, and Remote Desktop Connection. These labs allow me to utilize several different Windows utilities and commands in order to diagnose problems</p>
 
 <h2>Commands and Utilities Used</h2>
 <ul>
@@ -14,7 +14,6 @@
   <li>Defender Firewall</li>
   <li>Task Manager</li>
   <li>Device Manager</li>
-  <li>Reliability Monitor</li>
   <li>Remote Desktop</li>
 </ul>
 
