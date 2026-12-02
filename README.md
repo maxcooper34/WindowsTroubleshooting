@@ -30,6 +30,35 @@
 <h2>Troubleshooting walk-through:</h2>
 
 <p align="center">
-DNS Resolution Failure:
+ <b>DNS Resolution Failure:</b><br>
+  This is a simulation of a DNS failure. Below are the steps for how I went to troubleshoot the problem.
+</p>
+
+<p align="center">
+  <img width="600"  alt="Screenshot 2026-12-02 124538" src="https://github.com/user-attachments/assets/d0678453-7841-406f-b42a-2ca73b1c78cc" />
+</p>
+
+<p align="center">
+ <b>STEP 1: Run command ncpa.cpl and locate the Ethernet Properties in Network Connections and double click on both the IPv4 and IPv6 address properties</b>
+</p>
+
+<hr>
+
+<p align="center">
+<img width="600" alt="Screenshot 2026-12-02 124723" src="https://github.com/user-attachments/assets/47143b9e-549c-4370-9c6c-e2f9f2046ebd" />
+</p>
+
+<p align="center">
+ <b>STEP 2: Using the IPv4 properties, select "Use the following DNS server addresses" instead of "Obtain DNS server address automatically". Enter a non-routable address such as 192.168.1.254</b>
+</p>
+
+<hr>
+
+<p align="center">
+<img width="600"alt="Screenshot 2026-12-02 125237" src="https://github.com/user-attachments/assets/7f095595-55f3-4aea-962c-866472398112" />
+</p>
+
+<p align="center">
+ <b>STEP 3: Repeat STEP 2, but change the DNS server address to another non-routable address such as 100::1</b>
 </p>
 
