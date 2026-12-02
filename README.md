@@ -22,12 +22,13 @@
 <ul>
   <li>Windows 11 Pro</li>
   <li>VirtualBox</li>
+  <li>Command Prompt</li>
+  <li>Firefox</li>
 </ul>
 
 <h2>Troubleshooting walk-through:</h2>
 
 <p align="center">
-Launch the utility: <br/>
-
+DNS Resolution Failure:
 </p>
 
