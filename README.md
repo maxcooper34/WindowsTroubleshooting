@@ -1,7 +1,7 @@
 <h1>Windows Troubleshooting</h1>
 
 <h2>Description</h2>
-<p>Below are a series of Windows troubleshooting labs I prepared. They focus on DNS Resolution Failures, Boot Configuration Errors, Performance Issues, Corrupt User Profiles, and Remote Desktop Connection</p>
+<p>Below are a series of Windows troubleshooting labs I prepared. They focus on DNS Resolution Failures, Boot Configuration Errors, Performance Issues, Corrupt User Profiles, and Remote Desktop Connection. These labs allow me to utilize several different Windows utilities and commands in order to diagnose problems</p>
 
 
 <h2>Commands and Utilities Used</h2>
@@ -27,11 +27,10 @@
   <li>Firefox</li>
 </ul>
 
-<h2>Troubleshooting walk-through:</h2>
+<h2>Lab #1: DNS Resolution Failure</h2>
 
 <p align="center">
- <b>DNS Resolution Failure:</b><br>
-  This is a simulation of a DNS failure. Below are the steps for how I went to troubleshoot the problem.
+  This is a simulation of a DNS failure preventing the user from accessing the internet despite being connected to the network. Below are the steps for how I went to troubleshoot the problem.
 </p>
 
 <p align="center">
@@ -69,7 +68,7 @@
 </p>
 
 <p align="center">
- <b>STEP 4: Test internet connectivity. Ping google.com and query the DNS. Connection to internet has failed and DNS has timed out  </b>
+ <b>STEP 4: Test internet connectivity. Ping google.com and query the DNS. Connection to internet has failed and DNS has timed out.</b>
 </p>
 
 <hr>
@@ -85,14 +84,34 @@
 <hr>
 
 <p align="center">
-<img width="700"alt="Screenshot 2026-12-02 125625" src="https://github.com/user-attachments/assets/c0ebaa2e-596a-4fb5-86b6-1a6995c480af" />
 <img width="700" alt="Screenshot 2026-12-02 125610" src="https://github.com/user-attachments/assets/e5764fca-34ff-4eb5-8232-ff48b1faf88d" />
+<img width="700"alt="Screenshot 2026-12-02 125625" src="https://github.com/user-attachments/assets/c0ebaa2e-596a-4fb5-86b6-1a6995c480af" />
 
 </p>
 
 <p align="center">
- <b>STEP 6: Reconfigure both IPv4 and IPv6 to "Obtain DNS server address automatically"</b>
+ <b>STEP 6: Reconfigure both IPv4 and IPv6 to "Obtain DNS server address automatically".</b>
 </p>
 
 <hr>
+
+<p align="center">
+<img width="700" alt="Screenshot 2026-12-02 125754" src="https://github.com/user-attachments/assets/1c9da2b7-71c3-40bc-ae7b-24b911079481" />
+</p>
+
+<p align="center">
+ <b>STEP 7: Open Command Prompt and re-test connectivity by running another "ping" and "nslookup". Verify that the DNS server is connected again and internet can be reached and then flush the DNS.</b>
+</p>
+
+<hr>
+
+<p align="center">
+<img width="700" alt="Screenshot 2026-12-02 131143" src="https://github.com/user-attachments/assets/1ccfade6-7888-4e85-a92a-ca99dfeae035" />
+</p>
+
+<p align="center">
+ <b>STEP 8: Open internet browser again to confirm there is a proper connection.</b>
+</p>
+
+
 
