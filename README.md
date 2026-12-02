@@ -36,7 +36,7 @@
 <h2 id="l1">Lab #1: DNS Resolution Failure</h2>
 
 <p align="center">
-  This is a simulation of a DNS failure preventing the user from accessing the internet despite being connected to the network. Below are the steps for how I went to troubleshoot the problem.
+  This is a simulation of a DNS failure preventing the user from accessing the internet despite being connected to the network. Below are the steps for how I went to troubleshoot the problem, after initially breaking the server.
 </p>
 
 <p align="center">
