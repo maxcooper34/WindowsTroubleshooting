@@ -1,13 +1,21 @@
 <h1>Windows Troubleshooting</h1>
 
 <h2>Description</h2>
-This project
-<br />
+<p>Below are a series of Windows troubleshooting labs I prepared. They focus on DNS Resolution Failures</p>
 
 
-<h2>Languages and Utilities Used</h2>
+<h2>Commands and Utilities Used</h2>
 <ul>
-  <li>Powershell</li>
+  <li>ping</li>
+  <li>ipconfig</li>
+  <li>ipconfig /all</li>
+  <li>ipconfig /flushdns</li>
+  <li>nslookup</li>
+  <li>UEFI</li>
+  <li>Defender Firewarll</li>
+  <li>Task Manager</li>
+  <li>Device Manager</li>
+  <li>Reliability Monitor</li>
 </ul>
 
 <h2>Environments Used </h2>
