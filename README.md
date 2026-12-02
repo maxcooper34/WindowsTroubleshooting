@@ -119,5 +119,9 @@
  <b>STEP 8: Open internet browser again to confirm there is a proper connection.</b>
 </p>
 
+<br><br><br>
+
+<h2 id="l2">Lab #2: Boot Configuration, OS Cannot Boot</h2>
+
 
 
