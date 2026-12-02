@@ -1,7 +1,7 @@
 <h1>Windows Troubleshooting</h1>
 
 <h2>Description</h2>
-<p>Below are a series of Windows troubleshooting labs I prepared. They focus on DNS Resolution Failures</p>
+<p>Below are a series of Windows troubleshooting labs I prepared. They focus on DNS Resolution Failures, Boot Configuration Errors, Performance Issues, Corrupt User Profiles</p>
 
 
 <h2>Commands and Utilities Used</h2>
