@@ -3,7 +3,6 @@
 <h2>Description</h2>
 <p>Below are a series of Windows troubleshooting labs I prepared. They focus on DNS Resolution Failures, Boot Configuration Errors, Performance Issues, Corrupt User Profiles, and Remote Desktop Connection. These labs allow me to utilize several different Windows utilities and commands in order to diagnose problems</p>
 
-
 <h2>Commands and Utilities Used</h2>
 <ul>
   <li>ping</li>
@@ -27,7 +26,14 @@
   <li>Firefox</li>
 </ul>
 
-<h2>Lab #1: DNS Resolution Failure</h2>
+<h2>Labs</h2>
+<p><a href ="#l1">DNS Resolution Failure</a><br>
+Boot Configuration Problems<br>
+System Performance<br>
+Remote Desktop Connection<br>
+Corrupt User Profile</p>
+
+<h2 id="l1">Lab #1: DNS Resolution Failure</h2>
 
 <p align="center">
   This is a simulation of a DNS failure preventing the user from accessing the internet despite being connected to the network. Below are the steps for how I went to troubleshoot the problem.
