@@ -28,7 +28,7 @@
 <h2 id="l1">Ticket#1 (TKT-01): DNS Resolution Failure</h2>
 
 <p align="center">
- Employee A reports not being able to connect to the Google.com. They already tried restarting their computer. Company wi-fi is showing an active internet connection. Error code: dnsNOTFOUND
+ Employee A reports not being able to connect to Google.com. They already tried restarting their computer. Company wi-fi is showing an active internet connection. Error code: dnsNOTFOUND
 </p>
 
 <p align="center">
