@@ -3,8 +3,10 @@
 <h2>Description</h2>
 <p>Below are a series of Windows troubleshooting labs I prepared, with each one representing a ticket for different employees of a company. They focus on DNS Resolution Failures, Port Blocking, Performance & Permission Issues, as well as problems with Passwords. These labs allow me to simulate breaking things in a virtual environment, while utilizing different Windows utilities and commands in order to diagnose problems for the user</p>
 
-<h2>Commands, Utilities, and Environments Used</h2>
+<h2>Environments, Commands, and Utilities Used</h2>
 <ul>
+  <li>Windows 11 Pro</li>
+  <li>Command Prompt</li>
   <li>ping</li>
   <li>ipconfig</li>
   <li>ipconfig /all</li>
@@ -14,10 +16,7 @@
   <li>Task Manager</li>
   <li>Device Manager</li>
   <li>Remote Desktop Protocol</li>
-  <li>Windows 11 Pro</li>
-  <li>Microsoft Outlook</li>
   <li>VirtualBox</li>
-  <li>Command Prompt</li>
 </ul>
 
 
