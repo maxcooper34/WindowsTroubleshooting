@@ -8,10 +8,8 @@
   <li>Windows 11 Pro</li>
   <li>Command Prompt</li>
   <li>ping</li>
-  <li>ipconfig</li>
-  <li>ipconfig /all</li>
-  <li>ipconfig /flushdns</li>
   <li>nslookup</li>
+  <li>ipconfig /flushdns</li>
   <li>Defender Firewall</li>
   <li>Task Manager</li>
   <li>Device Manager</li>
