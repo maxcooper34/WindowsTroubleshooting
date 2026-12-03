@@ -122,5 +122,19 @@
  Employee B needs to be able to remote desktop into their work computer from home. Remote Desktop is enabled in settings for both computers. Error message recieved.
 </p>
 
+<p align="center">
+ <b>STEP 1: Open Settings and ensure Remote Desktop is enabled on both computers.</b>
+</p>
+
+<hr>
+
+<p align="center">
+ <b>STEP 2: Open Defender Firewall. Go to Windows Defender Firewall with Advance Security</b>
+</p>
+
+<p align="center">
+ <b>STEP 3: Create a new inbound rule by blocking port 3389.</b>
+</p>
+
 
 
