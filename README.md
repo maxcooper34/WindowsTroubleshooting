@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
- <b>STEP 1: Run command ncpa.cpl and locate the Ethernet Properties in Network Connections and double click on both the IPv4 and IPv6 address properties</b>
+ <b>STEP 1: Run command ncpa.cpl and locate the Ethernet Properties in Network Connections and double click on both the IPv4 and IPv6 address properties.</b>
 </p>
 
 <hr>
