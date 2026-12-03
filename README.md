@@ -29,10 +29,10 @@
 <a href ="#l4">Permission Issues</a><br>
 <a href ="#l5">Email Problems</a></p>
 
-<h2 id="l1">Ticket (TKT-01) #1: DNS Resolution Failure</h2>
+<h2 id="l1">TKT-01 (View Full Ticket Here): DNS Resolution Failure</h2>
 
 <p align="center">
- User A is unable to access the internet despite being connected to it. Troubleshooting steps below.
+ Employee A is unable to access the internet despite being connected to it. Troubleshooting steps below.
 </p>
 
 <p align="center">
