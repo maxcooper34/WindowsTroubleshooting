@@ -88,7 +88,7 @@
 </p>
 
 <p align="center">
- <b>STEP 6: Reconfigure both IPv4 and IPv6 to "Obtain DNS server address automatically".</b>
+ <b>STEP 6: Reconfigure both IPv4 and IPv6 back to "Obtain DNS server address automatically".</b>
 </p>
 
 <hr>
