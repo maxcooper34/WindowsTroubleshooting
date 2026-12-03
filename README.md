@@ -6,15 +6,15 @@
 <h2>Environments, Commands, and Utilities Used</h2>
 <ul>
   <li>Windows 11 Pro</li>
+  <li>VirtualBox</li>
   <li>Command Prompt</li>
   <li>ping</li>
   <li>nslookup</li>
   <li>ipconfig /flushdns</li>
   <li>Defender Firewall</li>
   <li>Task Manager</li>
-  <li>Device Manager</li>
-  <li>Remote Desktop Protocol</li>
-  <li>VirtualBox</li>
+  <li>Performance Monitor</li>
+  <li>Remote Desktop</li>
 </ul>
 
 
