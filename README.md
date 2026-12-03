@@ -1,7 +1,7 @@
 <h1>Windows Troubleshooting Ticketing System</h1>
 
 <h2>Description</h2>
-<p>Below are a series of Windows troubleshooting and configuration labs I prepared, with each one representing a ticket for various users. They focus on DNS Resolution Failures, Port Blocking, Performance & Permission Issues, as well as problems with email. These labs allow me to utilize several different Windows utilities and commands in order to diagnose problems for the user</p>
+<p>Below are a series of Windows troubleshooting labs I prepared, with each one representing a ticket for different employees of a company. They focus on DNS Resolution Failures, Port Blocking, Performance & Permission Issues, as well as problems with email. These labs allow me to simulate breaking things in a virtual environment, while also utilizing different Windows utilities and commands in order to diagnose problems for the user</p>
 
 <h2>Commands, Utilities, and Environments Used</h2>
 <ul>
@@ -18,7 +18,6 @@
   <li>Microsoft Outlook</li>
   <li>VirtualBox</li>
   <li>Command Prompt</li>
-  <li>Spiceworks</li>
 </ul>
 
 
