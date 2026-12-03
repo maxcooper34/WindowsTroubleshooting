@@ -3,7 +3,7 @@
 <h2>Description</h2>
 <p>Below are a series of Windows troubleshooting and configuration labs I prepared, with each one representing a ticket system for various users. They focus on DNS Resolution Failures, Port Blocking, Performance & Permission Issues, as well as problems with email. These labs allow me to utilize several different Windows utilities and commands in order to diagnose problems for the user</p>
 
-<h2>Commands and Utilities Used</h2>
+<h2>Commands, Utilities, and Environments Used</h2>
 <ul>
   <li>ping</li>
   <li>ipconfig</li>
@@ -13,24 +13,21 @@
   <li>Defender Firewall</li>
   <li>Task Manager</li>
   <li>Device Manager</li>
-  <li>Remote Desktop</li>
-</ul>
-
-<h2>Environments Used </h2>
-<ul>
+  <li>Remote Desktop Protocol</li>
   <li>Windows 11 Pro</li>
   <li>Microsoft Outlook</li>
   <li>VirtualBox</li>
   <li>Command Prompt</li>
-  <li>Firefox</li>
   <li>Spiceworks</li>
 </ul>
 
+
 <h2>Labs</h2>
 <p><a href ="#l1">DNS Resolution Failure</a><br>
-<a href ="#l3">Port Blocking using Firewall</a><br>
-<a href ="#l4">Remote Desktop Connection</a><br>
-<a href ="#l5">Corrupt User Profile</a></p>
+<a href ="#l2">Port Blocked</a><br>
+<a href ="#l3">Performance Issues</a><br>
+<a href ="#l4">Permission Issues</a><br>
+<a href ="#l5">Email Problems</a></p>
 
 <h2 id="l1">Ticket (TKT-01) #1: DNS Resolution Failure</h2>
 
