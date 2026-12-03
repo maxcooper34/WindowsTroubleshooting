@@ -1,7 +1,7 @@
 <h1>Windows Troubleshooting Ticketing System</h1>
 
 <h2>Description</h2>
-<p>Below are a series of Windows troubleshooting and configuration labs I prepared, with each one representing a ticket system for various users. They focus on DNS Resolution Failures, Port Blocking, Performance & Permission Issues, as well as problems with email. These labs allow me to utilize several different Windows utilities and commands in order to diagnose problems for the user</p>
+<p>Below are a series of Windows troubleshooting and configuration labs I prepared, with each one representing a ticket for various users. They focus on DNS Resolution Failures, Port Blocking, Performance & Permission Issues, as well as problems with email. These labs allow me to utilize several different Windows utilities and commands in order to diagnose problems for the user</p>
 
 <h2>Commands, Utilities, and Environments Used</h2>
 <ul>
@@ -29,10 +29,10 @@
 <a href ="#l4">Permission Issues</a><br>
 <a href ="#l5">Email Problems</a></p>
 
-<h2 id="l1">TKT-01 (View Full Ticket Here): DNS Resolution Failure</h2>
+<h2 id="l1">Ticket#1 (TKT-01): DNS Resolution Failure</h2>
 
 <p align="center">
- Employee A is unable to access the internet despite being connected to it. Troubleshooting steps below.
+ Employee A reports not being able to connect to the internet. Already tried restarting their computer. Internet is showing a proper connection. Error code: dnsNOTFOUND
 </p>
 
 <p align="center">
@@ -117,9 +117,10 @@
 
 <br><br><br>
 
-<h2 id="l2">Lab #2: Boot Configuration, OS Cannot Boot</h2>
+<h2 id="l1">Ticket#2 (TKT-01): Port Blocked By Firewall</h2>
+
 <p align="center">
-  This is a simulation of a computer that is unable to boot up due to incorrect boot order. 
+ Employee B needs to be able to remote desktop into their work computer from home. Remote Desktop is enabled in settings for both computers. Error message recieved.
 </p>
 
 
