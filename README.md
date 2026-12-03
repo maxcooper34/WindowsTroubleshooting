@@ -132,6 +132,8 @@
  <b>STEP 2: Open Defender Firewall. Go to Windows Defender Firewall with Advance Security</b>
 </p>
 
+<hr>
+
 <p align="center">
  <b>STEP 3: Create a new inbound rule by blocking port 3389.</b>
 </p>
