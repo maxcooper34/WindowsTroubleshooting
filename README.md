@@ -1,7 +1,7 @@
 <h1>Windows Troubleshooting Ticketing System</h1>
 
 <h2>Description</h2>
-<p>Below are a series of Windows troubleshooting labs I prepared, with each one representing a ticket for different employees of a company. They focus on DNS Resolution Failures, Port Blocking, Performance & Permission Issues, as well as problems with Email. These labs allow me to simulate breaking things in a virtual environment, while utilizing different Windows utilities and commands in order to diagnose problems for the user</p>
+<p>Below are a series of Windows troubleshooting labs I prepared, with each one representing a ticket for different employees of a company. They focus on DNS Resolution Failures, Port Blocking, Performance & Permission Issues, as well as problems with Passwords. These labs allow me to simulate breaking things in a virtual environment, while utilizing different Windows utilities and commands in order to diagnose problems for the user</p>
 
 <h2>Commands, Utilities, and Environments Used</h2>
 <ul>
@@ -23,10 +23,10 @@
 
 <h2>Labs</h2>
 <p><a href ="#l1">DNS Resolution Failure</a><br>
-<a href ="#l2">Port Blocked</a><br>
+<a href ="#l2">Port Blocking</a><br>
 <a href ="#l3">Performance Issues</a><br>
 <a href ="#l4">Permission Issues</a><br>
-<a href ="#l5">Email Problems</a></p>
+<a href ="#l5">Password Resets</a></p>
 
 <h2 id="l1">Ticket#1 (TKT-01): DNS Resolution Failure</h2>
 
