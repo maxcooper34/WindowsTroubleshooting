@@ -1,7 +1,7 @@
-<h1>Windows Troubleshooting & Configurations - DNS, OS Booting, Firewall Port Blocking, User Profiles, and Remote Desktop</h1>
+<h1>Windows Troubleshooting Ticketing System</h1>
 
 <h2>Description</h2>
-<p>Below are a series of Windows troubleshooting and configuration labs I prepared. They focus on DNS Resolution Failures, Boot Configuration Errors, Port Blocking, Corrupt User Profiles, and Remote Desktop Connection. These labs allow me to utilize several different Windows utilities and commands in order to diagnose problems</p>
+<p>Below are a series of Windows troubleshooting and configuration labs I prepared, with each one representing a ticket system for various users. They focus on DNS Resolution Failures, Port Blocking, Performance & Permission Issues, as well as problems with email. These labs allow me to utilize several different Windows utilities and commands in order to diagnose problems for the user</p>
 
 <h2>Commands and Utilities Used</h2>
 <ul>
@@ -10,7 +10,6 @@
   <li>ipconfig /all</li>
   <li>ipconfig /flushdns</li>
   <li>nslookup</li>
-  <li>UEFI</li>
   <li>Defender Firewall</li>
   <li>Task Manager</li>
   <li>Device Manager</li>
@@ -20,23 +19,23 @@
 <h2>Environments Used </h2>
 <ul>
   <li>Windows 11 Pro</li>
-  <li>Windows RE </li>
+  <li>Microsoft Outlook</li>
   <li>VirtualBox</li>
   <li>Command Prompt</li>
   <li>Firefox</li>
+  <li>Spiceworks</li>
 </ul>
 
 <h2>Labs</h2>
 <p><a href ="#l1">DNS Resolution Failure</a><br>
-<a href ="#l2">Boot Configuration Problems</a><br>
 <a href ="#l3">Port Blocking using Firewall</a><br>
 <a href ="#l4">Remote Desktop Connection</a><br>
 <a href ="#l5">Corrupt User Profile</a></p>
 
-<h2 id="l1">Lab #1: DNS Resolution Failure</h2>
+<h2 id="l1">Ticket (TKT-01) #1: DNS Resolution Failure</h2>
 
 <p align="center">
-  This is a simulation of a DNS failure preventing the user from accessing the internet despite being connected to the network. Below are the steps for how I went to troubleshoot the problem, after initially breaking the server.
+ User A is unable to access the internet despite being connected to it. Troubleshooting steps below.
 </p>
 
 <p align="center">
