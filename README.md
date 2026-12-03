@@ -108,7 +108,7 @@
 </p>
 
 <p align="center">
- <b>STEP 8: Open internet browser again to confirm there is a proper connection.</b>
+ <b>STEP 8: Open internet browser again to confirm web pages can be accessed again.</b>
 </p>
 
 <br><br><br>
