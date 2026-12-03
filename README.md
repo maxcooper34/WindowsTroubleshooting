@@ -117,7 +117,7 @@
 
 <br><br><br>
 
-<h2 id="l1">Ticket#2 (TKT-01): Port Blocked By Firewall</h2>
+<h2 id="l2">Ticket#2 (TKT-01): Port Blocked By Firewall</h2>
 
 <p align="center">
  Employee B needs to be able to remote desktop into their work computer from home. Remote Desktop is enabled in settings for both computers. Error message recieved.
