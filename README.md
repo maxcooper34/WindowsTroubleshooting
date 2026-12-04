@@ -157,13 +157,19 @@
 </p>
 
 <p align="center">
- <b>STEP 3: Open Defender Firewall. Go to Windows Defender Firewall with Advance Security</b>
+ <b>STEP 3: Open Defender Firewall. Go to Windows Defender Firewall with Advance Security.</b>
 </p>
 
 <hr>
 
 <p align="center">
- <b>STEP 4: Create a new inbound rule by blocking port 3389.</b>
+<img width="600" alt="Screenshot 2026-12-04 121011" src="https://github.com/user-attachments/assets/8c800a48-8560-4356-8593-3b199c901e54" />
+<img width="600" alt="Screenshot 2026-12-04 121023" src="https://github.com/user-attachments/assets/5946ff36-868a-4e72-adc8-5717b878d8a7" />
+
+</p>
+
+<p align="center">
+ <b>STEP 4: Create a new inbound rule by blocking port 3389 using both TCP and UDP protocols.</b>
 </p>
 
 
