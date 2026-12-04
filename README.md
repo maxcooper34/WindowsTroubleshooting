@@ -13,10 +13,10 @@
   <li>nslookup</li>
   <li>ipconfig</li>
   <li>ipconfig /flushdns</li>
+  <li>Remote Desktop</li>
   <li>Windows Defender Firewall</li>
   <li>Task Manager</li>
-  <li>Performance Monitor</li>
-  <li>Remote Desktop</li>
+  <li>Resource Monitor</li>
 </ul>
 
 
