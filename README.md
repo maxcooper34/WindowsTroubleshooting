@@ -135,7 +135,7 @@
 <hr>
 
 <p align="center">
- <b>STEP 2: Grab the host machine's IPv4 address by running the command ipconfig in Command Prompt.</b>
+ <b>STEP 2: Grab the host machine's IPv4 address (10.0.0.99) by running the command "ipconfig".</b>
 </p>
 
 <hr>
