@@ -217,7 +217,7 @@
 </p>
 
 <p align="center">
- <b>STEP 8: Open up Remote Desktop Connection and try connecting again. You should see a message stating "The identity of the remote computer cannot be identified. Do you want to click on it anyway?" Click yes and Employee B can now Remote Desktop to their computer.</b>
+ <b>STEP 8: Open up Remote Desktop Connection and try connecting again. You should see a message stating "The identity of the remote computer cannot be identified. Do you want to click on it anyway?" Click yes and Employee B can now remote desktop into their computer.</b>
 </p>
 
 <br><br><br>
