@@ -218,7 +218,7 @@
 </p>
 
 <p align="center">
- <b>STEP 8: Check Powershell again to confirm the port is open. TcpTestSuceceded should now return True. Open up Remote Desktop Connection and try connecting again. You should see a message stating "The identity of the remote computer cannot be identified. Do you want to click on it anyway?" Click yes and Employee B can now remote desktop into their computer.</b>
+ <b>STEP 8: Check Powershell again to confirm the ports are back open. TcpTestSuceceded should now return True. Open up Remote Desktop Connection and try connecting again. You should see a message stating "The identity of the remote computer cannot be identified. Do you want to click on it anyway?" Click yes and Employee B can now remote desktop into their computer.</b>
 </p>
 
 <br><br><br>
