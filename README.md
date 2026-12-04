@@ -190,6 +190,15 @@
 
 <hr>
 
+<p align="center">
+<img width="600" alt="Screenshot 2026-12-04 123238" src="https://github.com/user-attachments/assets/043c3f01-616d-4637-9021-f1531b3f42e4" />
+</p>
+
+<p align="center">
+ <b>STEP 6: Open Remote Desktop Connection in Settings and enter the host computers 10.0.0.99 IPv4 address. Confirm that the connection is denied</b>
+</p>
+
+<hr>
 
 
 
