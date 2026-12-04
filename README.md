@@ -165,12 +165,22 @@
 <p align="center">
 <img width="600" alt="Screenshot 2026-12-04 121011" src="https://github.com/user-attachments/assets/8c800a48-8560-4356-8593-3b199c901e54" />
 <img width="600" alt="Screenshot 2026-12-04 121023" src="https://github.com/user-attachments/assets/5946ff36-868a-4e72-adc8-5717b878d8a7" />
-
+<img width="600"  alt="Screenshot 2026-12-04 122922" src="https://github.com/user-attachments/assets/fe4027ec-8043-419a-9c0e-9593c168d33c" />
 </p>
+
+<p align="center">
+ <b>STEP 4: Create new inbound rules by blocking port 3389 using both TCP and UDP protocols.</b>
+</p>
+
+<hr>
 
 <p align="center">
  <b>STEP 4: Create a new inbound rule by blocking port 3389 using both TCP and UDP protocols.</b>
 </p>
+
+<hr>
+
+
 
 
 
