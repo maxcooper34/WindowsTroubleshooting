@@ -154,7 +154,7 @@
 </p>
 
 <p align="center">
- <b>STEP 3: Open Defender Firewall. Go to Windows Defender Firewall with Advance Security.</b>
+ <b>STEP 3: Open Windows Defender Firewall. Go to Windows Defender Firewall with Advance Security.</b>
 </p>
 
 <hr>
