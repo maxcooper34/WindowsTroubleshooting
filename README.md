@@ -11,6 +11,7 @@
   <li>ping</li>
   <li>nslookup</li>
   <li>ipconfig</li>
+  <li>netstat -a</li>
   <li>ipconfig /flushdns</li>
   <li>Defender Firewall</li>
   <li>Task Manager</li>
@@ -47,7 +48,7 @@
 </p>
 
 <p align="center">
- <b><ins>The Break</ins></b>
+ <b><ins>THE BREAK</ins></b>
 </p>
 
 <p align="center">
@@ -93,7 +94,7 @@
 </p>
 
 <p align="center">
- <b><ins>The Fix</ins></b>
+ <b><ins>THE FIX</ins></b>
 </p>
 
 <p align="center">
@@ -125,7 +126,7 @@
 <h2 id="l2">Ticket#2 (TKT-02): Port Blocked By Firewall</h2>
 
 <p align="center">
- Employee B needs to be able to remote desktop into their work computer from home. Remote Desktop is enabled in settings for both computers. Error message recieved.
+ Employee B needs to be able to remote desktop into their work computer from home. They say Remote Desktop is enabled in settings for host computer. Error message recieved.
 </p>
 
 <p align="center">
@@ -133,7 +134,7 @@
 </p>
 
 <p align="center">
- <b>STEP 1: Open Settings and ensure Remote Desktop is enabled on the host computer. In this case, the host is a virtual machine I will be connecting to.</b>
+ <b>STEP 1: Open Settings and double check that Remote Desktop is enabled on the host computer. In this case, the host is a virtual machine I will be connecting to.</b>
 </p>
 
 <hr>
@@ -169,13 +170,22 @@
 </p>
 
 <p align="center">
+ <b><ins>THE BREAK</ins></b>
+</p>
+
+
+<p align="center">
  <b>STEP 4: Create new inbound rules by blocking port 3389 using both TCP and UDP protocols.</b>
 </p>
 
 <hr>
 
 <p align="center">
- <b>STEP 4: Create a new inbound rule by blocking port 3389 using both TCP and UDP protocols.</b>
+<img width="600" alt="Screenshot 2026-12-04 123039" src="https://github.com/user-attachments/assets/3e02cdd1-67e3-4972-859e-a082c94a4673" />
+</p>
+
+<p align="center">
+ <b>STEP 5: Run netstat -a to confirm ports 3389 are not showing.</b>
 </p>
 
 <hr>
