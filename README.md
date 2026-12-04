@@ -72,7 +72,7 @@
 </p>
 
 <p align="center">
- <b>STEP 4: Test internet connectivity. Ping google.com and query the DNS. Connection to internet has failed and DNS has timed out.</b>
+ <b>STEP 4: Test internet connectivity. Ping google.com and query the DNS. Connection to internet network has failed and DNS has timed out.</b>
 </p>
 
 <hr>
