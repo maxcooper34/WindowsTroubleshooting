@@ -181,7 +181,7 @@
 </p>
 
 <p align="center">
- <b>STEP 5: Open Windows Powershell and run the command Test-NetConnection 10.0.0.99 -Port 3389. It should return a failed connection</b>
+ <b>STEP 5: Open Windows Powershell and run the command Test-NetConnection 10.0.0.99 -Port 3389. It should return a failed connection.</b>
 </p>
 
 <hr>
