@@ -82,7 +82,7 @@
 </p>
 
 <p align="center">
- <b>STEP 5: Check internet connection to ensure the DNS server has truly failed and web pages cannot be accessed. Message shows site cannot be reached with error "dnsNOTFOUND"</b>
+ <b>STEP 5: Check internet connection to ensure the web pages cannot be accessed. Message shows site cannot be reached with error "dnsNOTFOUND"</b>
 </p>
 
 <hr>
