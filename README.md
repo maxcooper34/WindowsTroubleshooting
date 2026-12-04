@@ -225,4 +225,6 @@
 
 <h2 id="l3">Ticket#3 (TKT-03): Computer Performance Issues</h2>
 
-
+<p align="center">
+ Employee C reports that their computer has been acting very slow the last couple of days. They have also have received a popup saying "Your computer is low on memory." Employee C has stated this is urgent because they haven't been able to get their reports in on time.
+</p>
