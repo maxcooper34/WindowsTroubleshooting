@@ -107,7 +107,7 @@
 </p>
 
 <p align="center">
- <b>STEP 7: Open Command Prompt and re-test connectivity by running another "ping" and "nslookup". Verify that the DNS server is connected again and internet can be reached and then flush the DNS.</b>
+ <b>STEP 7: Open Command Prompt and re-test connectivity by running another ping and nslookup. Verify that the DNS server is connected again and internet can be reached and then flush the DNS.</b>
 </p>
 
 <hr>
@@ -143,13 +143,17 @@
 </p>
 
 <p align="center">
- <b>STEP 2: Grab the host machine's IPv4 address (10.0.0.99) by running the command "ipconfig".</b>
+ <b>STEP 2: Grab the host machine's IPv4 address (10.0.0.99) by running the command ipconfig.</b>
 </p>
 
 <hr>
 
 <p align="center">
  <b><ins>The Break</ins></b>
+</p>
+
+<p align="center">
+<img width="600" alt="Screenshot 2026-12-04 120856" src="https://github.com/user-attachments/assets/08884e0c-eac4-4c6b-be57-73beff3757e3" />
 </p>
 
 <p align="center">
