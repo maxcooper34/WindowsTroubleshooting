@@ -129,6 +129,10 @@
 </p>
 
 <p align="center">
+<img width="700" alt="Screenshot 2026-12-04 113334" src="https://github.com/user-attachments/assets/d9601bcf-315a-4adc-ad94-1a3ee28802b4" />
+</p>
+
+<p align="center">
  <b>STEP 1: Open Settings and ensure Remote Desktop is enabled on the host computer. In this case, the host is a virtual machine I will be connecting to.</b>
 </p>
 
