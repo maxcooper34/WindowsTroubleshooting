@@ -8,11 +8,11 @@
   <li>Windows 11 Pro</li>
   <li>VirtualBox</li>
   <li>Command Prompt</li>
+  <li>Powershell</li>
   <li>ping</li>
   <li>nslookup</li>
   <li>ipconfig</li>
   <li>ipconfig /flushdns</li>
-  <li>netstat -a</li>
   <li>Windows Defender Firewall</li>
   <li>Task Manager</li>
   <li>Performance Monitor</li>
@@ -177,11 +177,11 @@
 <hr>
 
 <p align="center">
-<img width="600" alt="Screenshot 2026-12-04 123039" src="https://github.com/user-attachments/assets/3e02cdd1-67e3-4972-859e-a082c94a4673" />
+<img width="600" alt="Screenshot 2026-12-04 145232" src="https://github.com/user-attachments/assets/71b3605e-070d-4be8-be7b-2a371b52393e" />
 </p>
 
 <p align="center">
- <b>STEP 5: Run netstat -a to confirm ports 3389 are not showing.</b>
+ <b>STEP 5: Open Windows Powershell and run the command Test-NetConnection 10.0.0.99 -Port 3389. It should return a failed connection</b>
 </p>
 
 <hr>
@@ -211,13 +211,14 @@
 <hr>
 
 <p align="center">
+<img width="600" alt="Screenshot 2026-12-04 145419" src="https://github.com/user-attachments/assets/eebcd05a-ac26-45e4-bc96-628a9c8549c8" />
 <img width="600" alt="Screenshot 2026-12-04 125920" src="https://github.com/user-attachments/assets/c3ef8918-9237-4b19-8732-548dc1c59ac2" />
 <img width="600" alt="Screenshot 2026-12-04 125935" src="https://github.com/user-attachments/assets/104dee79-d3ad-4bcf-b960-83b0dff3aed2" />
 
 </p>
 
 <p align="center">
- <b>STEP 8: Open up Remote Desktop Connection and try connecting again. You should see a message stating "The identity of the remote computer cannot be identified. Do you want to click on it anyway?" Click yes and Employee B can now remote desktop into their computer.</b>
+ <b>STEP 8: Check Powershell again to confirm the port is open. TcpTestSuceceded should now return True. Open up Remote Desktop Connection and try connecting again. You should see a message stating "The identity of the remote computer cannot be identified. Do you want to click on it anyway?" Click yes and Employee B can now remote desktop into their computer.</b>
 </p>
 
 <br><br><br>
