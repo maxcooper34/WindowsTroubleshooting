@@ -120,7 +120,7 @@
 </p>
 
 <p align="center">
- <b>STEP 1: Open Settings and ensure Remote Desktop is enabled on both computers.</b>
+ <b>STEP 1: Open Settings and ensure Remote Desktop is enabled on the host computer. In this case, the host is a virtual machine I will be connecting to.</b>
 </p>
 
 <hr>
