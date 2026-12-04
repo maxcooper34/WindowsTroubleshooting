@@ -139,6 +139,10 @@
 <hr>
 
 <p align="center">
+<img width="600" alt="730041855-3f70bd6b-5344-4deb-96e6-b155513fce05" src="https://github.com/user-attachments/assets/04b444b2-0cba-484f-8962-85ede3661109" />
+</p>
+
+<p align="center">
  <b>STEP 2: Grab the host machine's IPv4 address (10.0.0.99) by running the command "ipconfig".</b>
 </p>
 
