@@ -126,7 +126,7 @@
 <h2 id="l2">Ticket#2 (TKT-02): Port Blocked By Firewall</h2>
 
 <p align="center">
- Employee B needs to be able to remote desktop into their work computer from home. They say Remote Desktop is enabled in settings for host computer. Error message recieved.
+ Employee B needs to be able to remote desktop into their work computer from home. They say Remote Desktop is enabled in settings for host computer. Error message saying "Remote Desktop can't connect to the computer for the following reasons..."
 </p>
 
 <p align="center">
