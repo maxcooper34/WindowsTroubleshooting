@@ -191,7 +191,7 @@
 </p>
 
 <p align="center">
- <b>STEP 6: Open Remote Desktop Connection in Settings and enter the host computers 10.0.0.99 IPv4 address. Confirm that the connection is denied.</b>
+ <b>STEP 6: Open Remote Desktop Connection in Settings and enter the host computer's 10.0.0.99 IPv4 address. Confirm that the connection is denied.</b>
 </p>
 
 <hr>
