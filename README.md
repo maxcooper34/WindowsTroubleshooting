@@ -11,9 +11,9 @@
   <li>ping</li>
   <li>nslookup</li>
   <li>ipconfig</li>
-  <li>netstat -a</li>
   <li>ipconfig /flushdns</li>
-  <li>Defender Firewall</li>
+  <li>netstat -a</li>
+  <li>Windows Defender Firewall</li>
   <li>Task Manager</li>
   <li>Performance Monitor</li>
   <li>Remote Desktop</li>
@@ -195,11 +195,37 @@
 </p>
 
 <p align="center">
- <b>STEP 6: Open Remote Desktop Connection in Settings and enter the host computers 10.0.0.99 IPv4 address. Confirm that the connection is denied</b>
+ <b>STEP 6: Open Remote Desktop Connection in Settings and enter the host computers 10.0.0.99 IPv4 address. Confirm that the connection is denied.</b>
 </p>
 
 <hr>
 
+<p align="center">
+<img width="600" alt="Screenshot 2026-12-04 125619" src="https://github.com/user-attachments/assets/a7fbe427-3a33-4b26-a120-fe8df3f7b5fc" />
+</p>
 
+<p align="center">
+ <b><ins>THE FIX</ins></b>
+</p>
+
+<p align="center">
+ <b>STEP 7: Open up Windows Defender Firewall again and go back to the Inbound Rules page. Right click on the newly created rules and click on Disable Rule.</b>
+</p>
+
+<hr>
+
+<p align="center">
+<img width="600" alt="Screenshot 2026-12-04 125920" src="https://github.com/user-attachments/assets/c3ef8918-9237-4b19-8732-548dc1c59ac2" />
+<img width="600" alt="Screenshot 2026-12-04 125935" src="https://github.com/user-attachments/assets/104dee79-d3ad-4bcf-b960-83b0dff3aed2" />
+
+</p>
+
+<p align="center">
+ <b>STEP 8: Open up Remote Desktop Connection and try connecting again. You should see a message stating "The identity of the remote computer cannot be identified. Do you want to click on it anyway?" Click yes and the employee can now Remote Desktop to their computer now.</b>
+</p>
+
+<br><br><br>
+
+<h2 id="l2">Ticket#3 (TKT-03): Computer Performance Issues</h2>
 
 
