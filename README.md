@@ -150,10 +150,6 @@
 <hr>
 
 <p align="center">
- <b><ins>The Break</ins></b>
-</p>
-
-<p align="center">
 <img width="600" alt="Screenshot 2026-12-04 120856" src="https://github.com/user-attachments/assets/08884e0c-eac4-4c6b-be57-73beff3757e3" />
 </p>
 
