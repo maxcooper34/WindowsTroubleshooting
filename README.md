@@ -10,6 +10,7 @@
   <li>Command Prompt</li>
   <li>ping</li>
   <li>nslookup</li>
+  <li>ipconfig</li>
   <li>ipconfig /flushdns</li>
   <li>Defender Firewall</li>
   <li>Task Manager</li>
@@ -43,6 +44,10 @@
 
 <p align="center">
 <img width="600" alt="Screenshot 2026-12-02 124723" src="https://github.com/user-attachments/assets/47143b9e-549c-4370-9c6c-e2f9f2046ebd" />
+</p>
+
+<p align="center">
+ <b><ins>The Break</ins></b>
 </p>
 
 <p align="center">
@@ -88,6 +93,10 @@
 </p>
 
 <p align="center">
+ <b><ins>The Fix</ins></b>
+</p>
+
+<p align="center">
  <b>STEP 6: Reconfigure both IPv4 and IPv6 back to "Obtain DNS server address automatically".</b>
 </p>
 
@@ -126,13 +135,23 @@
 <hr>
 
 <p align="center">
- <b>STEP 2: Open Defender Firewall. Go to Windows Defender Firewall with Advance Security</b>
+ <b>STEP 2: Grab the host machine's IPv4 address by running the command ipconfig in Command Prompt.</b>
 </p>
 
 <hr>
 
 <p align="center">
- <b>STEP 3: Create a new inbound rule by blocking port 3389.</b>
+ <b><ins>The Break</ins></b>
+</p>
+
+<p align="center">
+ <b>STEP 3: Open Defender Firewall. Go to Windows Defender Firewall with Advance Security</b>
+</p>
+
+<hr>
+
+<p align="center">
+ <b>STEP 4: Create a new inbound rule by blocking port 3389.</b>
 </p>
 
 
